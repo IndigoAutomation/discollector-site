@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    { "source": "/discodigger", "destination": "https://discodigger.vercel.app/discodigger/" },
+    { "source": "/discodigger/:path*", "destination": "https://discodigger.vercel.app/discodigger/:path*" }
+  ]
+}

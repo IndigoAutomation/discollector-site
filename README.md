@@ -13,3 +13,5 @@ Landing page e informativa sulla privacy di [Discollector](https://discollector.
 - Colori e font sono gli stessi di `src/components/theme.ts` dell'app (Plus Jakarta Sans in `fonts/`, licenza OFL).
 - `icon.png` e `favicon.png` vengono da `assets/icon.png` dell'app (logo borsa). `img/*.jpg` sono catture dell'app;
   `img/qr-app-store.svg` porta a https://apps.apple.com/app/id6830593741 (rigenerabile con `segno`).
+- `vercel.json`: `discollector.com/discodigger` inoltra (riscrittura, l'indirizzo resta quello) al progetto Vercel `discodigger`, la web app
+  Pro che vive nella repo privata dell'app in `web/discodigger`. Login, cookie e ritorno da Discogs restano così su `discollector.com`.
