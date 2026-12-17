@@ -1,5 +1,4 @@
 /* Solo dig.html (presentazione di DiscoDigger). Telefoni, computer, chip e --p vengono da landing.css e landing.js. */
-.top-links { display: flex; gap: 10px; }
 .dd-links .store { margin: 0; }
 .ghost.big { min-height: 60px; padding: 0 24px; border-radius: 18px; font-size: 16px; font-weight: 600; }
 
