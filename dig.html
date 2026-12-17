@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <script src="redirect.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DiscoDigger: dig the whole of Discogs · Discollector Pro</title>
+  <meta name="description" content="DiscoDigger is the digging web app included with Discollector Pro: the whole Discogs catalogue with filters for rare records, a crate to flip and listen to, dig lists and picks that learn your taste.">
+  <meta name="theme-color" content="#0E0D12">
+  <meta property="og:title" content="DiscoDigger: dig the whole of Discogs">
+  <meta property="og:description" content="Filters for rare records, a crate to flip and listen to, dig lists and picks that learn your taste. Included with Discollector Pro.">
+  <meta property="og:image" content="https://discollector.com/img/dd/og.jpg">
+  <meta property="og:url" content="https://discollector.com/dig.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.png">
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="landing.css">
+  <link rel="stylesheet" href="dig.css">
+  <script src="landing.js" defer></script>
+</head>
+<body class="landing">
+  <!-- Pagina di presentazione di DiscoDigger. La web app vera è su /discodigger/ (riscrittura in vercel.json). -->
+  <nav class="top">
+    <div class="wide">
+      <a class="brand" href="./"><img src="icon.png" alt=""><span>Discollector</span></a>
+      <div class="top-links">
+        <a class="ghost" href="discodigger/">Sign in</a>
+        <a class="pill" href="https://apps.apple.com/app/id6830593741">Get the app</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Apertura: il computer apre il coperchio, due telefoni ai lati -->
+  <header class="hero dig-hero" data-scroll>
+    <div class="hero-copy wide">
+      <span class="eyebrow pro-tag"><i class="marble"></i>Included with Discollector Pro</span>
+      <h1>DiscoDigger: dig the whole of <em>Discogs.</em></h1>
+      <p>Find the records nobody else is digging. Filter by how many people own and want them, flip the crate one record at a time, listen right away and keep what you find.</p>
+      <div class="dd-links">
+        <a class="store" href="https://apps.apple.com/app/id6830593741">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6s-2.5-1-2.5-3.7zM14.1 5.6c.6-.8 1.1-1.9 1-3-1 0-2.1.6-2.8 1.4-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.5 2.8-1.3z"/></svg>
+          <span><small>Get Pro in the app</small>App Store</span>
+        </a>
+        <a class="ghost big" href="discodigger/">Already Pro? Sign in with Discogs</a>
+      </div>
+    </div>
+    <div class="dig-stage" aria-hidden="true">
+      <div class="laptop h-l"><div class="lid"><img src="img/dd/desk-dig.jpg" alt=""></div><div class="base"></div></div>
+      <div class="slot h-p1"><div class="phone"><div class="screen"><img src="img/dd/recipes.jpg" alt=""></div></div></div>
+      <div class="slot h-p2"><div class="phone"><div class="screen"><img src="img/dd/flip.jpg" alt=""></div></div></div>
+    </div>
+  </header>
+
+  <!-- Racconto: il telefono resta fermo, scorrendo cambiano schermata e testo -->
+  <section class="story" data-scroll data-steps="4">
+    <div class="sticky">
+      <div class="wide story-grid">
+        <ol class="captions">
+          <li class="on"><span>01 · Recipes</span><h2>Start from a recipe.</h2><p>Hidden gems, Bottom of the crate, No year no clue, Never reissued, White labels, Test pressings: one tap and the hunt is set.</p></li>
+          <li><span>02 · Tools</span><h2>Every Discogs filter, and then some.</h2><p>Genre, style, format, country, decade, label, credits. Tap once to include, twice to exclude. Then slide how many people have it and want it.</p></li>
+          <li><span>03 · Flip the crate</span><h2>Flip it record by record.</h2><p>Play the video right away, nudge the tempo, check BPM and key. Skip, keep it, or send it to your Discogs wantlist.</p></li>
+          <li><span>04 · Dig lists</span><h2>Keep what you find.</h2><p>Save records in dig lists with a note, play a whole list and find them again in the app on your phone.</p></li>
+        </ol>
+        <div class="story-stage" aria-hidden="true">
+          <div class="slot back b1"><div class="phone"><div class="screen"><img src="img/dd/lists.jpg" alt=""></div></div></div>
+          <div class="slot back b2"><div class="phone"><div class="screen"><img src="img/dd/search.jpg" alt=""></div></div></div>
+          <div class="slot main"><div class="phone"><div class="screen stack">
+            <img class="on" src="img/dd/recipes.jpg" alt="">
+            <img src="img/dd/search.jpg" alt="">
+            <img src="img/dd/flip.jpg" alt="">
+            <img src="img/dd/lists.jpg" alt="">
+          </div></div></div>
+        </div>
+      </div>
+      <div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+    </div>
+  </section>
+
+  <!-- Computer: consigliati e scorciatoie da tastiera che salgono -->
+  <section class="desk" data-scroll>
+    <div class="wide">
+      <div class="dd-copy">
+        <span class="eyebrow">On the big screen</span>
+        <h2>Picks that learn how you dig.</h2>
+        <p>Start from any record and DiscoDigger brings you 20 picks from its label, artists, credits and scene, weighted by what you collect. The more you dig, the better they get. On the computer, a full dashboard you can drive from the keyboard.</p>
+      </div>
+      <div class="desk-stage" aria-hidden="true">
+        <div class="laptop d-l"><div class="lid"><img src="img/dd/desk-picks.jpg" alt=""></div><div class="base"></div></div>
+        <span class="cap q1">J</span><span class="cap q2">K</span><span class="cap q3 wide-cap">Space</span><span class="cap q4">L</span><span class="cap q5">W</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pro: il vinile marmorizzato gira, tre passi per entrare -->
+  <section class="pro" data-scroll>
+    <div class="wide pro-grid">
+      <div class="pro-disc" aria-hidden="true"><div class="disc marble"><span>PRO</span></div></div>
+      <div>
+        <span class="eyebrow">How to get in</span>
+        <h2>Included with Discollector Pro.</h2>
+        <ol class="steps">
+          <li><b>Get Discollector</b> on the App Store and sign in with your Discogs account.</li>
+          <li><b>Go Pro</b> in the app. It also brings DiscoDigger inside the app, unlimited price alerts and crates, and 100 photo scans every month.</li>
+          <li><b>Open discollector.com/discodigger</b> on your phone or computer and sign in with the same Discogs account.</li>
+        </ol>
+        <p class="note">Buying always happens on Discogs: every record has an “Open on Discogs” link.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Finale col QR, come nella home -->
+  <section class="final" data-scroll>
+    <div class="wide final-grid">
+      <div>
+        <h2>Start digging.</h2>
+        <p>Discollector is free on the App Store for iPhone. Go Pro in the app and DiscoDigger is yours.</p>
+        <a class="store" href="https://apps.apple.com/app/id6830593741">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6s-2.5-1-2.5-3.7zM14.1 5.6c.6-.8 1.1-1.9 1-3-1 0-2.1.6-2.8 1.4-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.5 2.8-1.3z"/></svg>
+          <span><small>Download on the</small>App Store</span>
+        </a>
+      </div>
+      <div class="final-stage">
+        <div class="slot f1"><div class="phone"><div class="screen qr-screen">
+          <img class="qr-logo" src="icon.png" alt="">
+          <img class="qr-code" src="img/qr-app-store.svg" alt="QR code to download Discollector from the App Store">
+          <b>Scan to download</b>
+        </div></div></div>
+      </div>
+    </div>
+    <footer class="wide">
+      <p><a href="./">Discollector</a> · <a href="privacy.html">Privacy</a></p>
+      <p>Contact: <a href="mailto:info@discollector.com">info@discollector.com</a></p>
+      <p>Data provided by Discogs. Discollector uses the Discogs API but is not affiliated with, sponsored or endorsed by Discogs.</p>
+    </footer>
+  </section>
+</body>
+</html>

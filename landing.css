@@ -170,6 +170,58 @@ body.landing {
   .f1 { --w: 56vw; }
 }
 
+/* DiscoDigger (anche in dig.html): computer con la web app, il coperchio si apre scorrendo */
+.laptop { position: absolute; width: var(--w); will-change: transform; }
+.lid {
+  aspect-ratio: 16 / 10;
+  padding: calc(var(--w) * 0.016);
+  border-radius: calc(var(--w) * 0.028) calc(var(--w) * 0.028) calc(var(--w) * 0.008) calc(var(--w) * 0.008);
+  background: #0B0A10;
+  box-shadow: 0 60px 110px rgba(0,0,0,0.6), 0 0 0 1px rgba(255,255,255,0.16), inset 0 0 0 1px rgba(255,255,255,0.08);
+  transform-origin: 50% 100%;
+  transform: perspective(1800px) rotateX(calc(max(0, 0.5 - var(--p)) * 70deg));
+}
+.lid img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top left; border-radius: calc(var(--w) * 0.01); }
+.base { position: relative; height: calc(var(--w) * 0.03); margin: 0 -7%; border-radius: 2px 2px 50% 50% / 2px 2px 100% 100%;
+  background: linear-gradient(180deg, #E4E1EC 0%, #A6A1B8 35%, #4A4560 100%); box-shadow: 0 30px 50px rgba(0,0,0,0.5); }
+.base::before { content: ''; position: absolute; left: 50%; top: 0; width: 16%; height: 40%; transform: translateX(-50%);
+  border-radius: 0 0 10px 10px; background: rgba(43,40,55,0.35); }
+
+/* Pro: vinile viola marmorizzato, come nella paywall dell'app */
+.marble { background: conic-gradient(from 20deg, #7804F0, #B58CFF, #FFBBCB, #7C5CFF, #4A1F8C, #D8C9FF, #7804F0); }
+.pro-tag { display: inline-flex; align-items: center; gap: 10px; }
+.pro-tag .marble { width: 18px; height: 18px; border-radius: 50%; box-shadow: inset 0 0 0 5px rgba(0,0,0,0.18); }
+.ghost { display: inline-flex; align-items: center; min-height: 40px; padding: 0 18px; border-radius: 999px; color: var(--night-ink);
+  background: var(--glass); border: 1px solid var(--glass-edge); font-size: 15px; }
+.ghost:hover { text-decoration: none; background: rgba(255,255,255,0.14); }
+.chip { position: absolute; z-index: 5; padding: 10px 18px; border-radius: 999px; font-weight: 700; font-size: 17px; white-space: nowrap;
+  color: var(--night); box-shadow: 0 20px 40px rgba(0,0,0,0.45); will-change: transform; }
+
+.dd { padding: 120px 0 40px; }
+.dd-copy { text-align: center; position: relative; z-index: 6; }
+.dd h2 { font-size: clamp(36px, 5.5vw, 68px); line-height: 1.02; letter-spacing: -2px; margin: 20px auto 18px; max-width: 12em; }
+.dd-copy p { font-size: 19px; max-width: 34em; margin: 0 auto; }
+.dd-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 28px; }
+.dd-stage { position: relative; height: clamp(460px, 52vw, 680px); margin-top: 40px; }
+.dd-stage .l1 { --w: min(78%, 880px); left: 50%; top: 4%; transform: translate(-50%, calc((0.5 - var(--p)) * 10vh)); }
+.dd-stage .p1 { --w: clamp(150px, 17vw, 230px); right: 2%; top: 22%; z-index: 4;
+  transform: translateY(calc((0.5 - var(--p)) * 40vh)) rotate(calc(14deg - var(--p) * 10deg)); }
+.c1 { background: var(--mint); left: 3%; top: 16%; transform: translateY(calc((0.5 - var(--p)) * 30vh)) rotate(-6deg); }
+.c2 { background: var(--amber); left: 8%; top: 70%; transform: translateY(calc((var(--p) - 0.5) * 24vh)) rotate(4deg); }
+.c3 { background: var(--lilac); right: 20%; top: 84%; transform: translateY(calc((var(--p) - 0.5) * 20vh)); }
+
+@media (max-width: 800px) {
+  .dd { padding-top: 64px; }
+  .dd-copy p { font-size: 17px; }
+  .dd-stage { height: 92vw; margin-top: 28px; }
+  .dd-stage .l1 { --w: 94%; top: 6%; }
+  .dd-stage .p1 { --w: 36vw; right: -2%; top: 30%; }
+  .chip { font-size: 14px; padding: 8px 14px; }
+  .c1 { left: 0; top: 2%; }
+  .c2 { left: 2%; top: 80%; }
+  .c3 { right: 30%; top: 90%; }
+}
+
 /* Movimento ridotto: telefoni fermi, cambiano solo le schermate */
 @media (prefers-reduced-motion: reduce) {
   .landing [data-scroll] { --p: 0.5 !important; }

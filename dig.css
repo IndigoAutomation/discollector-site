@@ -1,0 +1,74 @@
+/* Solo dig.html (presentazione di DiscoDigger). Telefoni, computer, chip e --p vengono da landing.css e landing.js. */
+.top-links { display: flex; gap: 10px; }
+.dd-links .store { margin: 0; }
+.ghost.big { min-height: 60px; padding: 0 24px; border-radius: 18px; font-size: 16px; font-weight: 600; }
+
+/* Apertura */
+.dig-hero h1 { max-width: 12em; }
+.dig-hero .dd-links { margin-top: 28px; }
+.dig-stage { position: relative; height: clamp(480px, 54vw, 720px); margin-top: 48px; }
+.h-l { --w: min(70%, 860px); left: 50%; top: 6%; transform: translate(-50%, calc(var(--p) * -6vh)); }
+.h-p1 { --w: clamp(150px, 17vw, 240px); left: 1%; top: 18%; z-index: 4;
+  transform: translate(calc(var(--p) * -6vw), calc(var(--p) * 16vh)) rotate(calc(-12deg - var(--p) * 10deg)); }
+.h-p2 { --w: clamp(150px, 17vw, 240px); right: 1%; top: 26%; z-index: 4;
+  transform: translate(calc(var(--p) * 6vw), calc(var(--p) * 10vh)) rotate(calc(12deg + var(--p) * 10deg)); }
+/* nell'apertura il coperchio parte già aperto */
+.dig-hero .lid { transform: none; }
+
+/* Computer con le scorciatoie */
+.desk { padding: 120px 0 40px; }
+.desk h2, .pro h2 { font-size: clamp(36px, 5.5vw, 68px); line-height: 1.02; letter-spacing: -2px; margin: 20px auto 18px; max-width: 12em; }
+.desk-stage { position: relative; height: clamp(440px, 50vw, 660px); margin-top: 40px; }
+.d-l { --w: min(82%, 940px); left: 50%; top: 4%; transform: translate(-50%, calc((0.5 - var(--p)) * 8vh)); }
+.cap { position: absolute; z-index: 5; display: grid; place-items: center; min-width: 64px; height: 64px; padding: 0 18px; border-radius: 14px;
+  font-weight: 700; font-size: 24px; color: var(--night-ink); background: linear-gradient(180deg, #3A3450 0%, #221E30 100%);
+  box-shadow: 0 6px 0 #0B0A10, 0 24px 40px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.18); will-change: transform; }
+.wide-cap { font-size: 18px; min-width: 150px; }
+.q1 { left: 2%;  top: 12%; transform: translateY(calc((0.5 - var(--p)) * 34vh)) rotate(-8deg); }
+.q2 { left: 7%;  top: 52%; transform: translateY(calc((var(--p) - 0.5) * 26vh)) rotate(5deg); }
+.q3 { left: 38%; top: 88%; transform: translateY(calc((0.5 - var(--p)) * 18vh)); background: linear-gradient(180deg, #8F6BFF 0%, var(--accent) 100%); box-shadow: 0 6px 0 #3B2A8C, 0 24px 40px rgba(0,0,0,0.5); }
+.q4 { right: 4%; top: 18%; transform: translateY(calc((var(--p) - 0.5) * 30vh)) rotate(7deg); }
+.q5 { right: 9%; top: 66%; transform: translateY(calc((0.5 - var(--p)) * 24vh)) rotate(-4deg); }
+
+/* Pro */
+.pro { padding: 120px 0 40px; }
+.pro-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 56px; align-items: center; }
+.pro h2 { margin-left: 0; }
+.pro-disc { display: grid; place-items: center; }
+.disc { position: relative; width: min(100%, 440px); aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center;
+  box-shadow: 0 50px 90px rgba(0,0,0,0.55), inset 0 0 0 2px rgba(255,255,255,0.15);
+  transform: rotate(calc(var(--p) * 300deg)); will-change: transform; }
+/* solchi e riflesso del vinile */
+.disc::before { content: ''; position: absolute; inset: 0; border-radius: 50%;
+  background: repeating-radial-gradient(circle, rgba(0,0,0,0.12) 0 1px, transparent 1px 4px),
+              conic-gradient(from 300deg, transparent 0 10%, rgba(255,255,255,0.28) 14%, transparent 20% 60%, rgba(255,255,255,0.2) 64%, transparent 70%); }
+.disc span { position: relative; width: 34%; aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center;
+  background: var(--night-ink); color: #7804F0; font-weight: 700; font-size: clamp(20px, 2.6vw, 32px); letter-spacing: 3px; }
+.steps { list-style: none; counter-reset: s; margin: 8px 0 0; padding: 0; display: grid; gap: 22px; }
+.steps li { counter-increment: s; position: relative; padding-left: 64px; font-size: 18px; }
+.steps li::before { content: counter(s, decimal-leading-zero); position: absolute; left: 0; top: -2px; color: var(--accent-text); font-weight: 700; font-size: 26px; }
+.steps b { color: var(--night-ink); }
+.note { font-size: 15px; margin: 28px 0 0; }
+
+@media (max-width: 800px) {
+  .top-links .ghost { display: none; }
+  .dig-stage { height: 96vw; margin-top: 32px; }
+  .h-l { --w: 92%; top: 4%; }
+  .h-p1, .h-p2 { --w: 34vw; }
+  .h-p1 { left: -3%; top: 32%; }
+  .h-p2 { right: -3%; top: 36%; }
+  .ghost.big { min-height: 52px; font-size: 15px; }
+  .desk, .pro { padding-top: 64px; }
+  .desk-stage { height: 84vw; margin-top: 28px; }
+  .d-l { --w: 94%; }
+  .cap { min-width: 46px; height: 46px; font-size: 18px; padding: 0 12px; }
+  .wide-cap { min-width: 110px; font-size: 15px; }
+  .q1 { left: 0; top: 0; }
+  .q2 { left: 0; top: 60%; }
+  .q3 { left: 30%; top: 86%; }
+  .q4 { right: 0; top: 4%; }
+  .q5 { right: 2%; top: 70%; }
+  .pro-grid { grid-template-columns: 1fr; gap: 40px; }
+  .disc { width: 70vw; }
+  .steps li { font-size: 16px; padding-left: 52px; }
+}
