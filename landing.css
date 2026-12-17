@@ -29,6 +29,11 @@ body.landing {
 .top .wide { display: flex; align-items: center; justify-content: space-between; min-height: 68px; }
 .pill { display: inline-flex; align-items: center; min-height: 40px; padding: 0 18px; border-radius: 999px; background: var(--accent); color: var(--accent-ink); font-size: 15px; }
 .pill:hover { text-decoration: none; background: var(--accent2); }
+.top-links { display: flex; align-items: center; gap: 10px; }
+.pill, .nav-link { white-space: nowrap; }
+.nav-link { padding: 0 8px; color: var(--night-ink); font-weight: 600; font-size: 15px; }
+.nav-link:hover { color: var(--accent-text); text-decoration: none; }
+.nav-link[aria-current] { color: var(--accent-text); }
 
 .eyebrow { display: inline-block; padding: 6px 14px; border-radius: 999px; background: var(--glass); border: 1px solid var(--glass-edge); color: var(--accent-text); font-weight: 600; font-size: 14px; }
 .landing h1, .landing h2 { color: var(--night-ink); font-weight: 700; margin: 0; }
@@ -220,6 +225,11 @@ body.landing {
   .c1 { left: 0; top: 2%; }
   .c2 { left: 2%; top: 80%; }
   .c3 { right: 30%; top: 90%; }
+}
+
+/* Telefoni stretti: il menu sta su una riga senza il nome accanto al logo */
+@media (max-width: 420px) {
+  .top .brand span { display: none; }
 }
 
 /* Movimento ridotto: telefoni fermi, cambiano solo le schermate */
